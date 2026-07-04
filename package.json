@@ -1,0 +1,9 @@
+{
+  "name": "jenkins-demo",
+  "version": "1.0.0",
+  "scripts": {
+    "build": "echo 'Build completed successfully'",
+    "test": "echo 'All tests passed'",
+    "lint": "echo 'Linting passed'"
+  }
+}
